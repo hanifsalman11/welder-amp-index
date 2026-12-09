@@ -688,5 +688,15 @@
     "duty_pct": 35,
     "breaker_a": 30,
     "date": "2026-12-01"
+  },
+  {
+    "welder_name": "Jacket",
+    "slug": "jacket-settings-wire-speed-calculator",
+    "title": "Jacket Settings Calculator: Amps, Wire Speed (IPM) & Breaker (2026)",
+    "description": "Interactive Jacket settings chart & calculator. Compute exact MIG/TIG/Stick amperage (up to 200A), wire feed speed (212 IPM @ 1/8\"), voltage, and 30A breaker size.",
+    "max_amps": 200,
+    "duty_pct": 35,
+    "breaker_a": 30,
+    "date": "2026-12-09"
   }
 ]
