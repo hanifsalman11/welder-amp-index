@@ -698,5 +698,15 @@
     "duty_pct": 35,
     "breaker_a": 30,
     "date": "2026-12-09"
+  },
+  {
+    "welder_name": "Mig 165Ds Pro",
+    "slug": "mig-165ds-pro-settings-wire-speed-calculator",
+    "title": "Mig 165Ds Pro Settings Calculator: Amps, Wire Speed (IPM) & Breaker (2026)",
+    "description": "Interactive Mig 165Ds Pro settings chart & calculator. Compute exact MIG/TIG/Stick amperage, wire feed speed (IPM), arc voltage, and 240V breaker size.",
+    "max_amps": 200,
+    "duty_pct": 35,
+    "breaker_a": 30,
+    "date": "2026-12-20"
   }
 ]
