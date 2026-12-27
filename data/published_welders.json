@@ -718,5 +718,15 @@
     "duty_pct": 35,
     "breaker_a": 30,
     "date": "2026-12-23"
+  },
+  {
+    "welder_name": "What Is A Good Setting  A Mig Welder",
+    "slug": "what-is-a-good-setting-a-mig-welder-settings-wire-speed-calculator",
+    "title": "What Is A Good Setting  A Mig Welder Settings Calculator: Amps, Wire Speed (IPM) & Breaker (2026)",
+    "description": "Interactive What Is A Good Setting  A Mig Welder settings chart & calculator. Compute exact MIG/TIG/Stick amperage (up to 200A), wire feed speed (212 IPM @ 1/8\"), voltage, and 30A breaker size.",
+    "max_amps": 200,
+    "duty_pct": 35,
+    "breaker_a": 30,
+    "date": "2026-12-27"
   }
 ]
