@@ -728,5 +728,25 @@
     "duty_pct": 35,
     "breaker_a": 30,
     "date": "2026-12-27"
+  },
+  {
+    "welder_name": "1 8 Steel",
+    "slug": "1-8-steel-settings-wire-speed-calculator",
+    "title": "1 8 Steel Settings Calculator: Amps, Wire Speed (IPM) & Breaker (2026)",
+    "description": "Interactive 1 8 Steel settings chart & calculator. Compute exact MIG/TIG/Stick amperage, wire feed speed (IPM), arc voltage, and 240V breaker size.",
+    "max_amps": 200,
+    "duty_pct": 35,
+    "breaker_a": 30,
+    "date": "2026-12-29"
+  },
+  {
+    "welder_name": "1 4 Steel",
+    "slug": "1-4-steel-settings-wire-speed-calculator",
+    "title": "1 4 Steel Settings Calculator: Amps, Wire Speed (IPM) & Breaker (2026)",
+    "description": "Interactive 1 4 Steel settings chart & calculator. Compute exact MIG/TIG/Stick amperage (up to 200A), wire feed speed (212 IPM @ 1/8\"), voltage, and 30A breaker size.",
+    "max_amps": 200,
+    "duty_pct": 35,
+    "breaker_a": 30,
+    "date": "2026-12-29"
   }
 ]
